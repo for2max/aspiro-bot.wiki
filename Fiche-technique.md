@@ -9,6 +9,7 @@ Niveau 7: Une redstone = 28 energies / utilisation
 Legende : 7 + ( 3*niveau du bot)
 
 # RAYON
+------------
 de base : 1 blocks
 Un niveau = 1+block
 Niveau 1 : 2
